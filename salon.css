@@ -1,0 +1,27 @@
+#game:not(.lobby) #chrome .languages{display:none}
+#chrome .languages,#league .languages{background:#24160fed;border:1px solid #e6b066;color:#ffe0a2;font:bold 14px system-ui;border-radius:20px;padding:6px 9px;width:auto;min-height:38px;max-width:126px;margin:0 auto 10px}
+#chrome .languages{position:absolute;left:50%;transform:translateX(-50%);top:max(10px,env(safe-area-inset-top))}
+#league label{text-align:start}
+#home[dir=rtl] .action{text-align:right}
+#home[dir=rtl] .action strong,#home[dir=rtl] #leagueBar button{font-family:system-ui;letter-spacing:0}
+#home[dir=rtl] #standings{border-left:0;border-right:1px solid #b48651}
+#home .footer{flex-wrap:wrap}
+#result{touch-action:pan-y;overscroll-behavior:contain}
+#openTalk{display:block;width:100%;margin:0 auto 9px;min-height:44px;background:#392314;color:#ffdc95;border:1px solid #dda554;border-radius:8px;font-weight:bold}
+#openTalk:before{content:'✦';margin-inline-end:8px}
+#talk{width:min(94vw,420px);max-height:92dvh;background:linear-gradient(150deg,#492f20,#190f0a 70%);color:#fff0d4;border:1px solid #c29153;border-radius:15px;padding:20px;text-align:center;overscroll-behavior:contain;touch-action:pan-y}
+#talk::backdrop{background:#100a07ce;backdrop-filter:blur(4px)}
+#talk h2{font:bold 23px Georgia;margin:0 0 16px}
+#talk p{color:#e6caa7;font-size:13px;line-height:1.55}
+#talk button,#talk input{background:#271910;color:#ffe3ae;border:1px solid #ae8151;border-radius:7px;min-height:43px;padding:8px 10px;font-size:14px;min-width:0}
+#talk input{flex:1;background:#130c09;font-size:16px;user-select:text}
+#talk button[aria-pressed=true],#talk #sendText,#talk #createRoom,#talk #joinBtn{background:linear-gradient(#ffda90,#da9948);color:#241508;font-weight:bold}
+#talk form,#secret{display:flex;gap:7px;margin:10px 0;align-items:center;justify-content:center}
+#quick,#channels{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+#talk #exitTalk{margin-top:12px;width:100%}
+#talk #talkError{color:#ffb89a}#talkError:empty{display:none}
+#history{min-height:100px;max-height:29dvh;overflow-y:auto;text-align:start;padding:6px 0;margin:6px 0 12px;overscroll-behavior:contain}
+#history div{width:fit-content;max-width:86%;padding:8px 12px;margin:5px 0;border-radius:10px;background:#493223;overflow-wrap:anywhere}
+#history b{display:block;font-size:11px;color:#ffdc9b;margin-bottom:3px}
+#history .sent{margin-inline-start:auto;background:#25403e;color:#fff}
+#key{font:700 16px monospace;letter-spacing:1px;user-select:all}

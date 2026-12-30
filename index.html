@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#16110d">
+<title>Vengeance Valley — Duel western</title>
+<meta name="description" content="Un premier duel dans un univers western original.">
+<style>
+:root{color-scheme:dark;--cream:#f6e8cd;--gold:#e4b571;--rust:#a8582d;--ink:#13110e;--muted:#c0ae97;--line:#c3a57945}
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;background:#14110f;color:var(--cream);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}button:focus-visible{outline:2px solid #f6cf90;outline-offset:3px}button:disabled{opacity:.45;cursor:not-allowed}.game{position:relative;min-height:100svh;height:100svh;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 50% 40%,#8a6544 0,#392820 56%,#1a1310 100%);display:flex;flex-direction:column}.game:before{content:"";position:absolute;inset:0;z-index:-3;background-image:url('arena.webp');background-size:cover;background-position:center 45%;opacity:.94;transition:opacity .5s}.game:after{content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(180deg,rgba(18,13,9,.78) 0%,rgba(18,13,9,.2) 28%,transparent 42%,rgba(18,13,9,.33) 64%,#130f0be8 100%);pointer-events:none}.grain{position:absolute;inset:0;z-index:-1;pointer-events:none;box-shadow:inset 0 0 110px #120f0a99}.chrome{position:relative;display:flex;justify-content:space-between;align-items:center;padding:clamp(14px,3vw,26px) clamp(18px,4vw,36px);padding-top:max(18px,env(safe-area-inset-top));z-index:5}.brand-mini{font-family:Georgia,serif;color:#f0d7b6;font-size:16px;letter-spacing:2px;font-weight:bold}.currency{display:flex;align-items:center;gap:8px;font-weight:700;font-size:15px;letter-spacing:.5px;background:#1f170fc2;border:1px solid var(--line);border-radius:8px;padding:8px 11px}.coin{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;border:2px solid #c3954e;color:#ffe0a2;background:#6c4a26;font-size:14px;font-weight:900}.home{flex:1;display:flex;flex-direction:column;justify-content:space-between;align-items:center;padding:0 24px max(16px,env(safe-area-inset-bottom));max-width:560px;width:100%;margin:auto;text-align:center;min-height:0}.hero{padding-top:clamp(18px,5vh,55px)}.hero-rule{display:flex;align-items:center;justify-content:center;gap:10px;color:#edca91;font-size:12px;letter-spacing:4px;text-transform:uppercase;font-weight:600}.hero-rule:before,.hero-rule:after{content:"";height:1px;width:34px;background:#d4a97677}.logo{font-family:Georgia,"Times New Roman",serif;text-transform:uppercase;letter-spacing:-.07em;font-weight:900;font-size:clamp(60px,13vw,100px);line-height:.75;margin:21px 0 20px;text-shadow:0 4px 0 #3f2819,0 8px 18px #120d0b;transform:scaleX(.96)}.logo .amp{font-size:.5em;letter-spacing:-.01em;color:var(--gold);line-height:1;display:inline-block;vertical-align:middle;margin-right:.09em}.logo .glory{display:block;color:#ecd1a3;font-size:.81em;line-height:.95}.subtitle{font-size:clamp(13px,3vw,16px);font-weight:500;letter-spacing:2px;text-shadow:0 2px 6px #000;margin:0;color:#eadac0}.menu{width:100%;display:grid;gap:12px;padding-top:20px;max-width:410px}.action{position:relative;display:flex;align-items:center;justify-content:space-between;text-align:left;gap:14px;min-height:68px;border:1px solid #c5a17870;border-radius:5px;padding:12px 19px;background:linear-gradient(120deg,#302317ee,#18130fe6);box-shadow:0 4px 12px #08060455}.action strong{font-size:17px;font-weight:800;letter-spacing:.5px;text-transform:uppercase}.action small{display:block;font-size:13px;font-weight:500;letter-spacing:0;text-transform:none;color:#bba88e;margin-top:3px}.action.primary{background:linear-gradient(125deg,#d69753,#996033);border-color:#f1c48b;box-shadow:0 6px 25px #07040388;color:#24160e}.action.primary small{color:#402b1d}.action.primary:active{transform:translateY(1px)}.action-icon{font-size:24px;color:inherit;opacity:.85}.muted{color:var(--muted);font-size:12px}.menu-note{margin:4px 0 0;font-size:12px;letter-spacing:1px;color:#cdbb9e}.footer{display:flex;align-items:center;justify-content:center;gap:9px;padding:6px 0 0;font-size:13px;color:#bbab92}.footer button{border:0;background:transparent;color:inherit;padding:5px}.dot{width:4px;height:4px;border-radius:50%;background:#aa9475}
+[hidden]{display:none!important}.panel{flex:1;width:min(100%,520px);margin:0 auto;display:flex;flex-direction:column;justify-content:center;padding:24px 20px max(24px,env(safe-area-inset-bottom));text-align:center;overflow-y:auto}.surface{background:linear-gradient(160deg,#2c231aeF,#18130feF);border:1px solid #b6956455;box-shadow:0 12px 60px #08060470;border-radius:8px;padding:26px 20px}.eyeline{font-size:12px;letter-spacing:3px;color:var(--gold);font-weight:700;text-transform:uppercase;margin:0 0 9px}.heading{font-family:Georgia,serif;font-size:33px;line-height:1.04;margin:0 0 14px}.bodytext{color:#d7c6ae;font-size:15px;line-height:1.55;margin:10px 0 18px}.back{background:#1b150ed1;border:1px solid #c3a57955;border-radius:6px;padding:8px 13px;font-size:13px}.select-row{display:flex;gap:9px;margin:17px 0 22px}.option{flex:1;background:#392a1d;border:1px solid #a48a6250;border-radius:6px;padding:13px 10px;text-align:center;font-size:14px;line-height:1.3}.option.active{border-color:#f4c080;background:#624022;color:#ffdfb4}.option span{display:block;font-size:12px;color:#cbb59b;margin-top:5px}.full{display:block;width:100%;border-radius:5px;padding:14px;background:linear-gradient(125deg,#e1aa6d,#a26438);color:#28180e;font-weight:800;text-transform:uppercase;border:1px solid #f0c083;letter-spacing:1px}.ghost{margin-top:12px;background:#211910;border:1px solid #a28a6655;border-radius:5px;padding:12px;color:var(--cream);width:100%;font-size:14px}
+.duel{position:absolute;inset:0;z-index:4;display:flex;flex-direction:column;overflow:hidden;touch-action:none}.game.fighting:after{background:linear-gradient(180deg,#100d0ae6 0%,#180f0c2e 25%,transparent 39%,#180f0c0d 61%,#100d0ae8 100%)}.game.fighting:before{background-position:center 41%}.hud{display:grid;grid-template-columns:1fr auto 1fr;gap:13px;align-items:start;padding:max(15px,env(safe-area-inset-top)) 16px 0}.player{display:grid;gap:5px}.player.right{text-align:right}.player label{font-size:12px;letter-spacing:1.2px;font-weight:800;color:#f3dec2;text-transform:uppercase;text-shadow:0 2px 3px #000}.health{height:8px;background:#201b17;border:1px solid #c0a78965;border-radius:2px;overflow:hidden}.health>i{display:block;height:100%;background:linear-gradient(90deg,#d3a464,#e6d69d);width:100%;transition:width .25s}.right .health>i{background:linear-gradient(90deg,#92623e,#d5824e)}.vs{font-family:Georgia,serif;font-size:23px;font-weight:800;color:var(--gold);padding-top:5px}.arena-top{align-self:center;display:flex;align-items:center;gap:8px;margin:14px 0 0;padding:7px 12px;background:#1e180fcc;border:1px solid #c3a57960;border-radius:40px;font-size:12px;text-transform:uppercase;letter-spacing:1px;color:#edcca1}.arena-target{flex:1;position:relative;min-height:150px;overflow:hidden;margin:6px 0}.target{position:absolute;left:50%;top:48%;width:92px;height:118px;transform:translate(-50%,-50%);border:0;background:transparent;transition:left .2s,top .2s;pointer-events:none}.target:before{position:absolute;inset:15px;content:"";border:1px dashed #f8dbad70;border-radius:50%;opacity:.85}.target:after{content:"";position:absolute;top:50%;left:50%;width:7px;height:7px;border-radius:50%;transform:translate(-50%,-50%);background:#edb879;box-shadow:0 0 12px #ebaf69}.reticle{position:absolute;left:50%;top:48%;width:36px;height:36px;transform:translate(-50%,-50%);border:1.5px solid #fff0cf;border-radius:50%;box-shadow:0 0 9px #251307bb;pointer-events:none;transition:opacity .15s}.reticle:before,.reticle:after{content:"";position:absolute;background:#fff0cf;left:50%;top:50%;transform:translate(-50%,-50%)}.reticle:before{width:1px;height:44px}.reticle:after{width:44px;height:1px}.arena-message{position:absolute;left:50%;top:46%;transform:translate(-50%,-50%);text-align:center;width:min(88%,410px);padding:22px 16px;border:1px solid #b4996f65;background:#19130fe0;border-radius:6px;backdrop-filter:blur(8px);box-shadow:0 15px 34px #100a0866}.arena-message .heading{font-size:30px;margin:0}.arena-message .bodytext{font-size:14px;margin:8px 0 0}.cue{position:absolute;top:11%;left:50%;transform:translateX(-50%);font-family:Georgia,serif;font-weight:900;color:#ffe0a3;font-size:clamp(28px,8vw,52px);letter-spacing:2px;text-shadow:0 4px 4px #160e08,0 0 20px #ffb74580;white-space:nowrap;pointer-events:none}.match-result{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:11;width:min(92%,460px)}.duel-bottom{z-index:3;max-width:480px;width:100%;align-self:center;padding:10px 15px max(23px,env(safe-area-inset-bottom))}.status-line{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px;text-transform:uppercase;letter-spacing:1px;font-size:12px;font-weight:700;color:#e5c7a2}.rounds{display:flex;gap:6px}.round{width:10px;height:23px;border:1px solid #f2cd96;border-radius:5px 5px 2px 2px;background:linear-gradient(90deg,#a16e3b,#f4c88a,#a16e3b);box-shadow:0 0 3px #1a1109}.round.spent{opacity:.24;background:transparent}.controls{display:grid;grid-template-columns:1fr 1.65fr;gap:10px}.controls button{height:54px}.shoot{font-size:17px;border-radius:5px;border:1px solid #f0c083;background:linear-gradient(125deg,#d69753,#a75c33);font-weight:900;letter-spacing:1px;color:#24170d}.reload{border-radius:5px;border:1px solid #b7956577;background:#20170ee6;color:#e6d2b2;font-weight:700;font-size:14px}.small-bottom{display:flex;justify-content:space-between;align-items:center;margin-top:12px;font-size:12px;color:#cfbaa0}.linklike{border:0;padding:5px;background:transparent;color:inherit;text-decoration:underline;text-underline-offset:3px}.flash{position:absolute;inset:0;pointer-events:none;z-index:9;opacity:0;transition:opacity .25s;background:#c14e2e80}.flash.hit{opacity:1;transition:none}.flash.fire{background:#f7d79555;opacity:1;transition:none}.result-reward{font-weight:800;color:#e5bf7d;font-size:20px;margin:14px 0}.result-detail{padding:9px 0;margin:6px 0;color:#cdb496;font-size:14px}.equip-card{display:flex;align-items:center;gap:16px;padding:14px 10px;border-bottom:1px solid #c3a57935;text-align:left}.equip-card:last-child{border-bottom:0}.equip-card p{font-size:13px;margin:4px 0;color:#c7b294}.equip-icon{width:50px;height:50px;flex-shrink:0;display:grid;place-items:center;font-size:25px;border:1px solid #b99a6866;background:#382b20;border-radius:7px}.equip-card strong{font-size:15px}.equip-card .label{margin-left:auto;font-size:12px;color:#dfb46f}.notification{position:absolute;bottom:80px;left:50%;transform:translateX(-50%);max-width:90%;padding:12px 16px;z-index:20;background:#2c2118f2;border:1px solid #e6b87780;color:#f8e5c9;border-radius:6px;font-size:14px;text-align:center;box-shadow:0 8px 20px #0007}.sound-toggle{font-size:13px}
+@media(min-width:700px){.game:before{background-size:cover;background-position:center 47%;filter:saturate(.88)}.game:after{background:linear-gradient(90deg,#100c0ad9 0%,#100c0a30 30%,transparent 50%,#100c0a30 70%,#100c0ad9),linear-gradient(180deg,#150f0cc4 0%,transparent 35%,transparent 48%,#100c0aeb 100%)}.home{max-width:600px}.logo{font-size:100px}.menu{max-width:420px}.duel{max-width:620px;width:100%;left:50%;transform:translateX(-50%)}.game.fighting:before{background-position:center 45%;background-size:auto 100%;background-repeat:no-repeat}.game.fighting{background:#17100c}.game.fighting:after{background:linear-gradient(90deg,#100d0a 0%,#100d0a33 39%,#100d0a33 61%,#100d0a 100%)}.hero{padding-top:3vh}}
+@media(max-height:680px){.hero{padding-top:2vh}.logo{font-size:64px;margin:13px 0}.menu{gap:7px;padding-top:12px}.action{min-height:54px;padding:10px 14px}.action strong{font-size:15px}.action small{font-size:12px}.heading{font-size:27px}.surface{padding:18px 16px}.game:before{background-position:center 44%}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* Second prototype: animated arcade rival, sensor pose and audio feedback */
+.game.fighting:before{background-image:url('duel-arena.webp');background-position:center 42%;background-size:cover;transition:filter .25s,transform .25s;transform:scale(1.015)}
+.game.holstered:before{transform:scale(1.12) translateY(-12%);filter:blur(4px) brightness(.42)}
+.game.holstered:after{background:linear-gradient(180deg,#100d0ae8,#1b130fa0 50%,#100d0af2)}
+.game.fighting .arena-target{margin:0;isolation:isolate}
+.target{width:clamp(88px,24vw,136px);height:clamp(136px,36vw,204px);transition:none;transform:translate(-50%,-50%);z-index:1;background:url('outlaw.webp') center/contain no-repeat;filter:drop-shadow(0 10px 6px #0e090888)}
+.target:before{inset:auto;top:93%;left:13%;width:74%;height:13%;border:0;background:#1a110b6e;filter:blur(5px);z-index:-1}
+.target:after{display:none}
+.target.struck{filter:drop-shadow(0 0 12px #ffd17a) brightness(1.7)}
+.target .target-light{position:absolute;left:50%;top:44%;width:13px;height:13px;border:2px solid #ffdc8c;border-radius:50%;transform:translate(-50%,-50%);background:#c96d2655;box-shadow:0 0 10px #ffc565}
+.target .target-light:after{content:'';position:absolute;inset:-6px;border:1px solid #ffdb9a99;border-radius:50%}
+.reticle{z-index:3;transition:none;border-color:#fff4d8;box-shadow:0 0 7px #160e08, inset 0 0 5px #160e08}
+.arena-message{z-index:5;top:45%;padding:24px 18px;max-width:330px}
+.cue{z-index:5;top:5%;font-size:clamp(24px,7vw,42px)}
+.pose-visual{display:flex;justify-content:center;align-items:center;margin:5px auto 15px;height:62px;gap:14px}
+.phone-outline{display:grid;place-items:center;width:34px;height:58px;border:2px solid #efcd98;border-radius:7px;box-shadow:0 0 16px #dbab5a33;background:#211912;transform:rotate(0);transition:transform .28s}
+.phone-outline:before{content:'';display:block;width:9px;height:2px;border-radius:4px;background:#b89162;align-self:start;margin-top:4px}
+.pose-visual[data-pose="down"] .phone-outline{transform:rotate(65deg)}
+.pose-visual[data-pose="up"] .phone-outline{transform:rotate(0)}
+.pose-arrow{font-size:29px;font-weight:800;color:#e3b46d}
+.pose-meter{height:5px;background:#443426;border-radius:4px;overflow:hidden;margin:13px auto 0;width:85%}
+.pose-meter i{display:block;width:0;height:100%;background:#dfaa63;transition:width .12s}
+.phase-action{margin-top:16px;min-height:44px;background:linear-gradient(130deg,#d9a266,#aa673b);border:1px solid #f0c083;color:#26180d;font-weight:800;padding:11px 20px;border-radius:5px;width:100%}
+.alt-mode{margin-top:10px;font-size:13px;color:#d7c6ae;background:transparent;border:0;text-decoration:underline;text-underline-offset:3px;padding:8px}
+.status-line{font-size:13px}.arena-top{font-size:12px}
+.hitfx{position:absolute;width:18px;height:18px;transform:translate(-50%,-50%);border-radius:50%;z-index:4;pointer-events:none;box-shadow:0 0 15px 4px #ffcf65;background:#fff2ad;opacity:0}
+.hitfx.burst{animation:burst .3s ease-out}
+.hitfx.miss{background:#e2bf8c;box-shadow:0 0 7px 3px #8c6448}
+@keyframes burst{0%{opacity:1;transform:translate(-50%,-50%) scale(.3)}100%{opacity:0;transform:translate(-50%,-50%) scale(2.4)}}
+.result-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:17px 0}
+.result-stats div{padding:10px 6px;border:1px solid #b6956444;border-radius:5px;background:#1d170f}
+.result-stats b{display:block;font-size:21px;color:#f5d6a5}
+.result-stats span{display:block;font-size:12px;color:#c5af95;margin-top:4px}
+.safety{font-size:13px;line-height:1.45;color:#d1bda3;margin:10px 0 15px}
+@media(min-width:700px){.game.fighting:before{background-size:auto 100%;background-repeat:no-repeat}.target{height:180px;width:120px}}
+
+.audio-check{padding:9px 10px 8px;border:1px solid #b6956440;border-radius:6px;display:grid;gap:4px;background:#1a140e;margin:13px 0}.audio-test{border:0;background:transparent;color:#ffe0a6;font-weight:700;font-size:15px;min-height:32px}.audio-check span{font-size:12px;color:#c7b292}.motion-test{margin-top:13px;display:grid;gap:7px}.diag-status{font-size:13px;color:#e4b571;font-weight:700}.diag-status.good{color:#c7dfa1}.diag-status.error{color:#f3ad95}.motion-grid{height:92px;position:relative;background:radial-gradient(circle,#382a1a,#19140f);border:1px solid #b08d6166;border-radius:6px;overflow:hidden}.motion-grid:before,.motion-grid:after{content:'';position:absolute;background:#d3ad7744;left:50%;top:50%;transform:translate(-50%,-50%)}.motion-grid:before{width:100%;height:1px}.motion-grid:after{height:100%;width:1px}.motion-grid i{position:absolute;width:18px;height:18px;border:2px solid #ffe5ad;border-radius:50%;background:#c08238;box-shadow:0 0 12px #f4b65d77;left:50%;top:50%;transform:translate(-50%,-50%);z-index:2;transition:top .05s,left .05s}.diag-values{font-size:12px;color:#d4be9e;line-height:1.45}.diag-reset{background:transparent;color:#e4cbaa;border:0;text-decoration:underline;font-size:13px;padding:4px}.arena-message{max-height:calc(100% - 12px);overflow:auto}.small-bottom{gap:7px;flex-wrap:wrap}
+@media(max-height:700px){.motion-grid{height:66px}.arena-message{padding:14px}.motion-test{gap:4px}.pose-visual{margin:0 auto 5px;height:48px}.phone-outline{height:46px;width:29px}.arena-message .heading{font-size:24px}.arena-message .bodytext{font-size:13px}.select-row{margin:9px 0}.audio-check{margin:8px 0}}
+
+.motion-cross{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:46px;height:46px;border:2px solid #e6bb76;border-radius:50%}
+.motion-grid.locked .motion-cross{border-color:#b5ed95;background:#86bd552a}
+.motion-grid.locked i{background:#a5db79}
+#poseFill.holding{animation:hold 1s linear forwards;background:#a5db79}
+@keyframes hold{from{width:0}to{width:100%}}
+
+#setup{justify-content:flex-start}#setup .surface{margin:auto 0}
+.rank{display:grid;grid-template-columns:1fr auto;align-items:center;text-align:left;gap:8px;color:#edce9e;font-size:14px;margin:12px 0}
+.rank strong,.rank progress{grid-column:1/-1}
+.rank progress{width:100%;height:6px;accent-color:#e1a352}
+.rank select{background:#24190f;color:#ffe1ac;border:1px solid #aa8759;border-radius:4px;padding:8px;font:inherit}
+#result{max-height:92dvh;overflow-y:auto}
+#target{--size:min(46vh,clamp(182px,54vw,295px));width:calc(var(--size) * .6375);height:var(--size);background-size:100% 100%}
+.mark{position:absolute;width:8%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:55% 40% 60% 48%;background:radial-gradient(#ff684e 0 12%,#bc1713 35%,#670b05 66%,transparent 73%);box-shadow:0 0 3px #ee301a}
+#target.struck{filter:drop-shadow(0 0 7px #ffbe73) brightness(1.24)}
+#cue{font-size:clamp(20px,5.8vw,34px)}
+#shop{justify-content:flex-start;padding:10px 12px 30px}
+#shop .surface{padding:18px 12px}
+#shop .bodytext{font-size:14px;margin:9px auto 16px}
+.item{display:grid;grid-template-columns:34% 1fr;gap:12px;padding:13px 10px;margin:9px 0;border-radius:8px;border:1px solid #83613c80;background:linear-gradient(125deg,#38291d,#1d150f);text-align:left;align-items:center}
+.item.worn{border-color:#e7ad60;background:linear-gradient(120deg,#51391e,#25190e)}
+.item svg{width:100%;display:block;filter:drop-shadow(0 4px 3px #100900)}
+.item small{display:block;text-align:center;color:#e3ba80;font-weight:bold}
+.item h3{margin:0 0 4px;font:700 21px Georgia;color:#ffe1ad}
+.item p{font-size:13px;line-height:1.4;margin:0;color:#e0cbb0}
+.item button{font-weight:bold;font-size:13px;padding:10px 12px;border-radius:5px;border:1px solid #eabb78;background:#eab367;color:#281708;margin-top:8px}
+.item button:disabled,.item button[data-cancel]{opacity:1;background:#23190e;color:#dbbf95;border-color:#805f3d}
+#kit{color:#f4c27a;font-size:14px;font-weight:bold;margin:10px auto}
+#lens{position:absolute;inset:0;pointer-events:none}
+#field.scoped .reticle{width:min(65vw,270px);height:min(65vw,270px);border:6px solid #19130f;box-shadow:0 0 0 2px #c49964,0 0 0 100vmax #080604d9,inset 0 0 36px #160e08b0;background:radial-gradient(circle,#e63821 2px,transparent 3px)}
+#field.scoped .reticle:before{height:100%;background:#281d13}
+#field.scoped .reticle:after{width:100%;background:#281d13}
+.controls{grid-template-columns:1fr 100px;align-items:center;gap:14px}
+#grip{text-align:left;color:#edd4ae;font-size:13px;line-height:1.4}
+#grip strong{display:block;font:700 18px Georgia;color:#ffd595}
+#reload{height:38px;width:100%;margin-top:5px}
+#shoot{position:relative;justify-self:center;display:grid;place-items:center;touch-action:none;width:98px;height:98px;border-radius:50%;border:3px solid #d5a96c;background:conic-gradient(#4a392c,#e9c88b,#604b35,#28201c,#aa895e,#493a29);box-shadow:0 5px 0 #302219,0 7px 12px #100804,inset 0 0 0 3px #2c2016;transform:translateY(-5px);padding:0;-webkit-touch-callout:none;user-select:none}
+#shoot:disabled{opacity:.55}
+#shoot:active{transform:translateY(-2px)}
+#shoot.charging{box-shadow:0 0 20px #ffc261,inset 0 0 0 3px #322212}
+#cylinder{position:absolute;inset:5px;border-radius:50%;background:radial-gradient(#65544a,#211b18);transition:transform .19s;pointer-events:none}
+#cylinder i{position:absolute;left:50%;top:50%;width:21px;height:21px;margin:-10.5px;border-radius:50%;box-shadow:0 0 0 1px #b3976c,inset 0 2px 3px #100a07;background:radial-gradient(circle,#6a471e 9%,#fce4a2 12% 21%,#885425 25%,#efc776 35%,#9f6422 60%,#24160e 62%)}
+#cylinder i.empty{background:radial-gradient(#060505 43%,#271e19 63%,#75604c)}
+#shoot b{pointer-events:none;z-index:1;font-size:10px;letter-spacing:0;color:#ffdb9c;text-shadow:0 1px 2px black}
+.duel:not(.playing) .controls{display:none}
+@media(max-height:650px){.duel-bottom{padding-bottom:8px}.status-line,.small-bottom{margin:4px 0}.controls{height:82px}#shoot{scale:.84}}
+</style>
+<style>
+#game.noon:before{background-image:url(midi.webp);background-position:50% 49%;opacity:1}
+#game.noon:not(.holstered):before{filter:none}
+#game.noon:after{background:linear-gradient(#09364b66,transparent 35%,transparent 61%,#391f1266 78%,#271507f2)}
+#game.noon.fighting:not(.holstered):after{background:linear-gradient(#092b40de,transparent 16%,transparent 72%,#40221188 83%,#25140bf5)}
+.noon .hero-rule,.noon .subtitle,.noon .footer,.noon .menu-note{color:#fff7dd;text-shadow:0 1px 3px #241308,0 1px 6px #241308;font-weight:700}
+.noon .hero-rule:before,.noon .hero-rule:after{background:#ffedc5}
+.noon .reticle{border:2px solid ivory;box-shadow:0 0 0 1.5px #422110,inset 0 0 0 1px #422110}
+.noon .reticle:before,.noon .reticle:after{box-shadow:0 0 2px 1px #331e14}
+#target{transform-origin:50% 90%}
+.arena-top{font-size:11px;letter-spacing:.6px}
+.flash.hit{background:radial-gradient(ellipse at center,transparent 30%,#ae270cca);opacity:var(--force,.7)}
+#field{isolation:isolate}
+#rivalGun{grid-column:1/-1;color:#ffda99;font-size:13px;text-align:center;margin:0}
+</style><link rel="stylesheet" href="valley.css?v=17"><link rel="stylesheet" href="armory.css?v=17"><link rel="stylesheet" href="/league.css?v=17"><link rel="stylesheet" href="salon.css?v=17"><link rel="stylesheet" href="social.css?v=17"></head>
+<body>
+<main id="game" class="game noon">
+<div class="grain"></div>
+<header id="chrome" class="chrome"><button class="back" id="back" hidden>Retour</button><select class="languages"></select><button id="avatar" aria-label="Ma tenue"></button><button id="energy"><b class="resCount"></b> <span class="resTime"></span></button><span id="brandMini" class="brand-mini">VV</span><div class="currency" aria-label="Pièces"><span class="coin">V</span><span id="coins">0</span></div></header>
+<section id="home" class="home">
+<h1 class="vvtitle"><img src="vv.png" alt="Vengeance Valley"></h1>
+<div class="menu">
+<div id="leagueBar"><button id="identity">Mon profil</button><button id="standings">★ Classements</button></div>
+<button class="action primary" id="start"><span><strong>Jouer un duel</strong><small><span id="rankHome">Niveau 1 · 0 / 100 XP</span></small></span><span class="action-icon" aria-hidden="true">✦</span></button>
+<button id="online" hidden><span><strong>Duel en ligne</strong><small>À venir dans une prochaine version</small></span><span class="action-icon" aria-hidden="true">⊕</span></button>
+<button class="action" id="equipment"><span><strong>La boutique</strong><small>Portrait, tenues, armes et duels</small></span><span class="action-icon" aria-hidden="true">◆</span></button>
+<p class="menu-note">PROTOTYPE · VERSION 0.17</p>
+<div class="footer"><button class="friendsOpen"></button><button id="sound" class="sound-toggle">Son : activé</button><span class="dot"></span><button id="help">Comment jouer</button></div>
+</div>
+</section>
+<section id="setup" class="panel" hidden><div class="surface"><p class="eyeline" id="place">Mesa Clara</p><h2 class="heading">Le duel</h2><p id="versus"></p><p class="bodytext">Tiens ton téléphone droit devant toi, puis baisse-le quand le jeu te le demande. Au gong, relève-le et suis le rival mobile en orientant ton écran. Un impact dévie ta visée. Touche le Vautour pour retarder sa riposte.</p><div class="select-row"><button id="sensorMode" class="option">Mouvement<span>Capteurs du téléphone</span></button><button id="touchMode" class="option active">Tactile<span>Alternative sans capteur</span></button></div><p id="modeInfo" class="muted" aria-live="polite">Déplace le viseur en touchant l'écran. Appuie sur TIRER pour marquer un impact.</p><div id="kit"></div><div class="rank"><strong id="rankText"></strong><progress id="xp" max="100" value="0"></progress><label for="difficulty">Le Vautour</label><select id="difficulty"><option value="0">Mon niveau</option><option value="1">Niveau 1</option><option value="2">Niveau 2</option><option value="3">Niveau 3</option><option value="4">Niveau 4</option><option value="5">Niveau 5</option><option value="6">Niveau 6</option><option value="7">Niveau 7</option><option value="8">Niveau 8</option><option value="9">Niveau 9</option><option value="10">Niveau 10</option><option value="11">Niveau 11</option><option value="12">Niveau 12</option><option value="13">Niveau 13</option><option value="14">Niveau 14</option><option value="15">Niveau 15</option><option value="16">Niveau 16</option><option value="17">Niveau 17</option><option value="18">Niveau 18</option><option value="19">Niveau 19</option><option value="20">Niveau 20</option></select><p id="rivalGun" aria-live="polite"></p><label for="scene">Décor</label><select id="scene"><option value="noon">Plein midi</option><option value="sunset">Soleil couchant</option></select></div><div class="audio-check"><button class="audio-test" id="testAudio">♪ Tester musique et gong</button><span id="audioStatus" role="status">Son à vérifier</span></div><p class="safety">Reste sur place dans un espace dégagé. Les déplacements du rival sont virtuels.</p><button class="full" id="ready">Prêt pour le duel</button></div></section>
+<section id="shop" class="panel" hidden><div class="surface"><p class="eyeline" id="shopLevel"></p><h2 class="heading">La boutique</h2>
+<nav id="shopNav"><button id="faceTab">Portrait</button><button id="looksTab">Vestiaire</button><button id="armsTab">Armes</button><button id="ticketsTab">Duels</button></nav>
+<section id="face" hidden><div id="headshot"></div><div id="traits"></div><p class="bodytext">Choix gratuits et enregistrés automatiquement sur cet appareil.</p></section>
+<section id="looks">
+<div class="fitting"><div class="vista"><div id="mannequin"></div><small id="tryLabel"></small></div>
+<div class="choices"><select id="categories" aria-label="Catégorie de vêtements"></select><div id="swatches"></div></div></div>
+<p id="freeAt"></p><div class="purchase"><button id="cancelFit">Annuler</button><button id="wear"></button></div>
+<p class="bodytext">Choisis une catégorie et essaie les articles. Tu peux les acheter ou les obtenir gratuitement en montant de niveau. Les tenues changent uniquement ton apparence.</p></section>
+<section id="arms" hidden><select id="families" aria-label="Famille d’armes"><option value="revolver">Revolvers</option><option value="pump">Fusils à pompe</option><option value="scope">Fusils à lunette</option></select><p class="bodytext">Teste chaque arme à volonté, sans utiliser de duel. Elle est offerte au niveau indiqué.</p><div id="shelf"></div></section>
+<section id="tickets" hidden><div class="counter"><b class="resCount"></b> <span class="resTime"></span></div><p class="bodytext">Tu récupères un duel toutes les 15 minutes, même quand le jeu est fermé. La réserve contient jusqu’à 10 duels.</p><p class="bodytext">Une partie est décomptée au dégainage, après le gong. Un faux départ ne coûte rien.</p>
+<button id="refill"></button><button class="ghost" id="refillBack">Préparer un duel</button></section>
+<p class="bounty">★ &nbsp; Victoire &nbsp; +40 pièces · +50 XP</p>
+<button class="ghost" id="shopBack">Retour à l'accueil</button></div></section>
+<section id="duel" class="duel" hidden>
+<div class="hud"><div class="player"><span id="duelist"></span><label id="meLevel">Toi</label><div class="health"><i id="hp"></i></div></div><div class="vs">VS</div><div class="player right"><label id="foeLevel">Le Vautour</label><div class="health"><i id="enemyHp"></i></div></div></div>
+<div class="arena-top">Canyon de Cendre · Entraînement</div>
+<div class="arena-target" id="field"><div id="lens"><div class="target" id="target" hidden></div></div><div class="reticle" id="reticle" hidden></div><div id="cue" class="cue" hidden></div><div class="hitfx" id="hitfx"></div><div id="message" class="arena-message"><div class="pose-visual" id="poseVisual" data-pose="down"><span class="phone-outline"></span><span class="pose-arrow" id="poseArrow">↓</span></div><h2 id="messageTitle" class="heading">Attends le signal</h2><p id="messageText" class="bodytext">Ne relève pas trop tôt.</p><div class="motion-test" id="motionTest" hidden><div id="diagStatus" class="diag-status" role="status">Recherche des capteurs…</div><div class="motion-grid"><span class="motion-cross"></span><i hidden id="diagDot"></i></div><div class="diag-values" id="diagValues">Incline le téléphone pour faire bouger le point.</div><button id="resetDiag" class="diag-reset" hidden>Recentrer le point</button></div><div class="pose-meter" id="poseMeter"><i id="poseFill"></i></div><button id="phaseAction" class="phase-action" hidden></button><button id="altMode" class="alt-mode" hidden>Passer en mode tactile</button></div></div>
+<div class="duel-bottom"><div class="status-line"><span id="statusText">En attente</span><div class="rounds" id="rounds"></div></div><div class="controls"><div id="grip"><strong id="gunTitle"></strong><span id="gunHint"></span><button id="reload" class="reload" disabled>Recharger</button></div><button id="shoot" class="shoot" aria-label="Tirer" disabled><span id="cylinder"><i style="transform:rotate(0deg) translateY(-28px)"></i><i style="transform:rotate(60deg) translateY(-28px)"></i><i style="transform:rotate(120deg) translateY(-28px)"></i><i style="transform:rotate(180deg) translateY(-28px)"></i><i style="transform:rotate(240deg) translateY(-28px)"></i><i style="transform:rotate(300deg) translateY(-28px)"></i></span><b>TIR</b></button></div><div class="small-bottom"><span id="modeLabel">Mode tactile</span><button class="linklike" id="recenter" hidden>Recentrer</button><button class="linklike" id="quit">Quitter</button></div></div>
+<div class="flash" id="flash"></div>
+<div class="surface match-result" id="result" hidden><p class="eyeline">Fin du duel</p><h2 class="heading" id="resultTitle"></h2><div class="result-reward" id="reward"></div><p id="resultRank" aria-live="polite"></p><div class="result-stats" id="stats"></div><div class="result-detail" id="details"></div><p class="counter"><b class="resCount"></b> <span class="resTime"></span></p><button id="openTalk" hidden></button><button class="friendsOpen"></button><button id="again" class="full">Rejouer</button><button id="finish" class="ghost">Retour à l'accueil</button></div>
+</section>
+<div class="notification" id="notification" hidden role="status"></div>
+</main>
+<dialog id="league" aria-labelledby="leagueTitle">
+<button id="closeLeague" aria-label="Fermer">×</button>
+<select class="languages"></select><p class="stamp">★ &nbsp; VENGEANCE VALLEY &nbsp; ★</p>
+<h2 id="leagueTitle">Ton profil</h2>
+<form id="signup">
+<label>Nom ou surnom<input id="nickname" minlength="2" maxlength="18" placeholder="Ex. Billy du Rhône" autocomplete="nickname" required></label>
+<label>Pays représenté<select id="nation" required></select></label>
+<p>Ton pseudo, ton drapeau et tes scores seront visibles par les autres joueurs du jeu. Tu pourras modifier ton profil à tout moment.</p>
+<button class="gold" id="saveName">Créer mon profil</button>
+<button type="button" id="guest">Continuer sans classement</button>
+</form>
+<section id="board" hidden>
+<div id="rankcard"></div>
+<div class="toggles"><button id="world">Monde</button><button id="national">Par pays</button></div>
+<select id="filterCountry" aria-label="Pays du classement" hidden></select>
+<p id="leagueCount"></p>
+<div id="chart"></div>
+<p>Saison 1 · Duels contre l’IA<br>Une victoire vaut un point. À égalité, les joueurs partagent le même rang. Les essais et faux départs sont exclus.</p>
+<button class="gold" id="editName">Mon profil</button>
+</section>
+<p id="leagueError" role="status"></p></dialog>
+<dialog id="talk" aria-labelledby="talkTitle">
+<h2 id="talkTitle"></h2>
+<div id="channels"><button id="bot"></button><button id="invite"></button></div>
+<div id="intro"><p id="instructions"></p><button id="createRoom"></button>
+<form id="joinRoom"><input id="roomCode" dir="ltr" autocomplete="off" maxlength="16" required><button id="joinBtn"></button></form></div>
+<div id="room" hidden><div id="secret"><strong dir="ltr" id="key"></strong><button id="copyKey"></button></div>
+<p id="partner"></p><div id="contactActions" hidden></div><div id="history" role="log" aria-live="polite"></div><div id="quick"></div>
+<form id="compose"><input dir="auto" maxlength="160" id="draft" autocomplete="off" required><button id="sendText"></button></form></div>
+<p id="talkError" role="status"></p><button id="exitTalk"></button></dialog>
+<dialog id="social" aria-labelledby="socialTitle">
+<button id="closeSocial">×</button><h2 id="socialTitle"></h2>
+<form id="findFriend"><input id="friendName" maxlength="18" dir="auto" required><button id="addFriend"></button></form>
+<p id="challengeRules"></p><div id="people"></div><p id="socialStatus" role="status"></p>
+<button id="reloadSocial"></button></dialog>
+<dialog id="safety"><h3 id="safeTitle"></h3><p id="safeInfo"></p><select id="reason"></select>
+<div><button id="cancelSafe"></button><button id="confirmSafe"></button></div></dialog>
+<script src="words.js?v=17"></script><script src="social.js?v=17"></script><script src="salon.js?v=17"></script><script src="league.js?v=17"></script><script src="outfit.js?v=17"></script><script src="game.js?v=17"></script>
+</body></html>
